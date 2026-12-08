@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 340px;
+}
+
+.calculator {
+  background-color: #0f172a;
+  border: 2px solid #334155;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 24px 55px rgba(0, 0, 0, 0.5);
+}
+
+.screen {
+  background-color: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  text-align: right;
+  font-family: 'JetBrains Mono', monospace;
+  min-height: 74px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.formula {
+  font-size: 0.85rem;
+  color: #f59e0b;
+  min-height: 1.2em;
+  word-break: break-all;
+}
+
+.display {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #f8fafc;
+  word-break: break-all;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 60px;
+  gap: 8px;
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #f8fafc;
+  cursor: pointer;
+  transition: filter 0.12s ease, transform 0.08s ease;
+}
+
+.btn:hover {
+  filter: brightness(1.12);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-num {
+  background-color: #334155;
+}
+
+.btn-op {
+  background-color: #475569;
+  color: #38bdf8;
+}
+
+.btn-clear {
+  background-color: #dc2626;
+}
+
+.btn-equals {
+  background-color: #0284c7;
+}
+
+.span-two {
+  grid-column: span 2;
+}
+
+.span-row-two {
+  grid-row: span 2;
+}

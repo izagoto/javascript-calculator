@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="calculator">
+      <div class="screen">
+        <div id="formula" class="formula"></div>
+        <div id="display" class="display">0</div>
+      </div>
+
+      <div class="keypad">
+        <button id="clear" class="btn btn-clear span-two" type="button">AC</button>
+        <button id="divide" class="btn btn-op" data-op="/" type="button">/</button>
+        <button id="multiply" class="btn btn-op" data-op="*" type="button">x</button>
+
+        <button id="seven" class="btn btn-num" data-num="7" type="button">7</button>
+        <button id="eight" class="btn btn-num" data-num="8" type="button">8</button>
+        <button id="nine" class="btn btn-num" data-num="9" type="button">9</button>
+        <button id="subtract" class="btn btn-op" data-op="-" type="button">-</button>
+
+        <button id="four" class="btn btn-num" data-num="4" type="button">4</button>
+        <button id="five" class="btn btn-num" data-num="5" type="button">5</button>
+        <button id="six" class="btn btn-num" data-num="6" type="button">6</button>
+        <button id="add" class="btn btn-op" data-op="+" type="button">+</button>
+
+        <button id="one" class="btn btn-num" data-num="1" type="button">1</button>
+        <button id="two" class="btn btn-num" data-num="2" type="button">2</button>
+        <button id="three" class="btn btn-num" data-num="3" type="button">3</button>
+        <button id="equals" class="btn btn-equals span-row-two" type="button">=</button>
+
+        <button id="zero" class="btn btn-num span-two" data-num="0" type="button">0</button>
+        <button id="decimal" class="btn btn-num" type="button">.</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>
